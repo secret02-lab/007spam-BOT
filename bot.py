@@ -1,5 +1,6 @@
 # coding=utf-8
-#!/usr/bin/env python3
+#!/https://www.instagram.com/sksjsjaaaawwss1?jplx=MWN2YnliOWtrbDZjNA==
+
 
 """ 
 Before changing the program and publishing it somewhere, please
@@ -133,7 +134,9 @@ if __name__ == "__main__":
                     reasonid
                 )
             )
-            p.start() 
+            p.start( https://www.instagram.com/sksjsjaaaawwss1?jplx=MWN2YnliOWtrbDZjNA%3D%3D )
+                     spam
+                     b1
     
 
     
