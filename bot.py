@@ -27,7 +27,7 @@ from libs.utils import LoadUsers, LoadProxies, PrintChoices
 
 from libs.instaclient import InstaClient
 
-USERS = []
+USERS = [hmg.gjh]
 PROXIES = []
 
 def MultiThread(username, userid, loginuser, loginpass, proxy, reasonid):
